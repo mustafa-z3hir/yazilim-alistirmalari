@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Semantik Iletisim Formu — HTML5</title>
+  <style>
+    body { font-family: system-ui, sans-serif; background: #f1f5f9; display: grid; place-items: center; min-height: 100vh; margin: 0; }
+    form { background: #fff; padding: 2rem; border-radius: 12px; width: 100%; max-width: 420px; box-shadow: 0 8px 24px rgba(15,23,42,.08); }
+    label { display: block; font-size: .85rem; font-weight: 600; margin-top: 1rem; color: #334155; }
+    input, textarea { width: 100%; padding: .65rem; margin-top: .35rem; border: 1px solid #cbd5e1; border-radius: 8px; font: inherit; box-sizing: border-box; }
+    button { margin-top: 1.25rem; width: 100%; padding: .75rem; background: #2563eb; color: #fff; border: none; border-radius: 8px; font-weight: 600; cursor: pointer; }
+    button:hover { background: #1d4ed8; }
+  </style>
+</head>
+<body>
+  <form onsubmit="event.preventDefault(); alert('Form ornegi gonderildi!');">
+    <h2>Iletisim Formu</h2>
+    <label for="ad">Ad Soyad</label>
+    <input id="ad" type="text" required placeholder="Adiniz Soyadiniz">
+    <label for="email">E-posta</label>
+    <input id="email" type="email" required placeholder="ornek@example.com">
+    <label for="mesaj">Mesaj</label>
+    <textarea id="mesaj" rows="4" required placeholder="Mesajiniz..."></textarea>
+    <button type="submit">Gonder</button>
+  </form>
+</body>
+</html>

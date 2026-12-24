@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Responsive Kart Izgarasi — HTML5 &amp; CSS Grid</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: system-ui, sans-serif; background: #0f172a; color: #f8fafc; padding: 2rem; }
+    h1 { text-align: center; margin-bottom: 2rem; font-size: 1.8rem; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1.5rem; max-width: 1000px; margin: auto; }
+    .card { background: #1e293b; border: 1px solid #334155; border-radius: 12px; padding: 1.5rem; transition: transform .2s; }
+    .card:hover { transform: translateY(-4px); border-color: #38bdf8; }
+    .card h2 { font-size: 1.15rem; margin-bottom: .5rem; color: #38bdf8; }
+    .card p { font-size: .92rem; color: #cbd5e1; line-height: 1.5; }
+  </style>
+</head>
+<body>
+  <h1>CSS Grid Responsive Kartlar</h1>
+  <main class="grid">
+    <article class="card"><h2>Semantik HTML5</h2><p>Header, main, article ve footer etiketleriyle erisilebilir sayfa yapisi.</p></article>
+    <article class="card"><h2>Modern CSS Grid</h2><p>Media query gerektirmeden ekran boyutuna otomatik uyum saglayan izgara.</p></article>
+    <article class="card"><h2>Temiz Tipografi</h2><p>Sistem fontlari ve yuksek kontrastli karanlik tema kullanimi.</p></article>
+  </main>
+</body>
+</html>

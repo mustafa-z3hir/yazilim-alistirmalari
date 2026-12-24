@@ -1,0 +1,8 @@
+site_ismi = ("Yeni Watch Film Ve Anime İzleme")
+print(site_ismi.upper())
+print(site_ismi.lower())
+print(site_ismi.find("Y"))
+print(site_ismi.find("Yeni"))
+print(site_ismi.replace("Yeni","Dizi"))
+print("Yeni" in site_ismi)
+print("Dizi" in site_ismi)
