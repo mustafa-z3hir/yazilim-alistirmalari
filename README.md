@@ -1,5 +1,8 @@
 # Yazılım Alıştırmaları (Python, JavaScript & HTML5)
 
+[![Live Demo](https://img.shields.io/badge/LIVE%20DEMO-OPEN%20NOW-00D9FF?style=for-the-badge&logo=githubpages&logoColor=white)](https://mustafa-z3hir.github.io/yazilim-alistirmalari/)
+
+
 Temel programlama kavramlarından modern ES6+, OOP, JSON dosya işlemleri ve semantik responsive HTML5/CSS Grid uygulamalarına kadar düzenli kod alıştırmaları arşivi.
 
 ## İçerik
