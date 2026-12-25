@@ -1,313 +1,42 @@
 <!DOCTYPE html>
-
-<html>
-
+<html lang="tr">
 <head>
-    <title>Ey Türk Gençliği !</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HTML5 Semantik Sayfa Düzeni (Layout)</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: system-ui, sans-serif; background: #0f172a; color: #f8fafc; min-height: 100vh; display: flex; flex-direction: column; }
+    header, footer { background: #1e293b; border-bottom: 1px solid #334155; padding: 1.25rem 2rem; text-align: center; }
+    footer { border-bottom: none; border-top: 1px solid #334155; margin-top: auto; color: #94a3b8; font-size: 0.9rem; }
+    nav { background: #172554; padding: 0.75rem 2rem; display: flex; justify-content: center; gap: 1.5rem; }
+    nav a { color: #7dd3fc; text-decoration: none; font-weight: 600; }
+    .layout { max-width: 960px; width: 100%; margin: 2rem auto; padding: 0 1.25rem; display: grid; grid-template-columns: 2fr 1fr; gap: 1.5rem; }
+    main, aside { background: #1e293b; border: 1px solid #334155; border-radius: 12px; padding: 1.5rem; }
+    h2 { color: #38bdf8; margin-bottom: 0.75rem; font-size: 1.2rem; }
+    p { color: #cbd5e1; line-height: 1.6; margin-bottom: 0.75rem; }
+    @media (max-width: 700px) { .layout { grid-template-columns: 1fr; } }
+  </style>
 </head>
-
 <body>
-    <p stayle="font-size: 30px;">
-
-        Birinci vazifen, Türk istiklâlini, Türk Cumhuriyetini, <strong>ilelebet, muhafaza ve müdafaa etmektir.
-
-Mevcudiyetinin ve istikbalinin yegâne temeli budur.</strong> <em> Bu temel, senin, en kıymetli hazinendir. İstikbalde dahi, seni bu hazineden mahrum etmek isteyecek, dahilî ve haricî bedhahların olacaktır.</em> <small>Bir gün, İstiklâl ve Cumhuriyeti müdafaa mecburiyetine düşersen, vazifeye atılmak için, içinde bulunacağın vaziyetin imkân ve şerâitini düşünmeyeceksin! Bu imkân ve şerâit, çok nâmüsait bir mahiyette tezahür edebilir. İstiklâl ve Cumhuriyetine kastedecek düşmanlar, bütün dünyada emsali görülmemiş bir galibiyetin</small> <mark> mümessili olabilirler. Cebren ve hile ile aziz vatanın, bütün kaleleri zaptedilmiş, bütün tersanelerine girilmiş, bütün orduları dağıtılmış ve memleketin her köşesi bilfiil işgal edilmiş olabilir.</mark><su> Bütün bu şerâitten daha elîm ve daha vahim olmak üzere, memleketin dahilinde, iktidara sahip olanlar gaflet ve dalâlet ve hattâ hıyanet içinde bulunabilirler. Hattâ bu iktidar sahipleri şahsî menfaatlerini, müstevlilerin siyasi emelleriyle tevhit edebilirler.</su><sub>Millet, fakr ü zaruret içinde harap ve bîtap düşmüş olabilir.
-
-Ey Türk istikbalinin evlâdı!</sub> İşte, bu ahval ve şerâit içinde dahi, vazifen; Türk İstiklâl ve Cumhuriyetini kurtarmaktır! Muhtaç olduğun kudret, damarlarındaki asil kanda mevcuttur!
-
-    </p>
-    <p stayle="font-size: 30px;">
-        Mustafa Kemal Atatürk - 20 Ekim 1927
-
-    </p>
-
-    <a href="https://www.google.com/search?gs_ssp=eJzj4tTP1TcwKTFLizdg9OJILEksObynKBsARAgHOw&q=atat%C3%BCrk&rlz=1C1YTUH_trTR1191TR1191&oq=atat%C3%BC&gs_lcrp=EgZjaHJvbWUqDwgBEC4YQxixAxiABBiKBTISCAAQABhDGOMCGLEDGIAEGIoFMg8IARAuGEMYsQMYgAQYigUyBggCEEUYOTIMCAMQABhDGIAEGIoFMg8IBBAAGEMYsQMYgAQYigUyCggFEC4YsQMYgAQyDwgGEAAYQxixAxiABBiKBTIMCAcQABhDGIAEGIoFMgwICBAAGEMYgAQYigUyCggJEAAYsQMYgATSAQk0ODE0ajBqMTWoAgywAgHxBdYeN0FBbIv6&sourceid=chrome&ie=UTF-8" target="_blank"
-     title="google link">Atatürk</a
-    >
-
-    <img 
-    src = "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Ataturk1930s.jpg/250px-Ataturk1930s.jpg"
-    width="200"
-    height="200"
-    alt=""
-    /> 
-
-    <style>
-        table,th,td{
-            border: 1px solid black;
-            border-collapse: collapse;
-        }
-    </style>
-
-    <table>
-    <thead>
-        <tr>
-            <th>Name</th>
-            <th>Department</th>
-            <th>Salary</th>
-        </tr>
-    </thead>
-
-    <tbody>
-        <tr>
-            <td>Mustafa</td>
-            <td>Bilişim</td>
-            <td>5000</td>
-        </tr>
-         <tr>
-            <td>Mustafa</td>
-            <td>Bilişim</td>
-            <td>5000</td>
-        </tr>
-         <tr>
-            <td>Mustafa</td>
-            <td>Bilişim</td>
-            <td>5000</td>
-        </tr>
-
-        </tbody>
-        
-
-    </table>
-
-
-<ul>
-    <li>Front End</li>
-    <ul>
-        <li>React</li>
-        <li>Vue</li>
-        <li>Angular</li>
-    </ul>
-    <li>Back End</li>
-    <ul>
-        <li>Python</li>
-        <li>Java</li>
-        <li>C#</li>
-    </ul>
-</ul>
-<ul type="circle">
-    <li>Front End</li>
-     <ul type="circle">
-        <li>React</li>
-        <li>Vue</li>
-        <li>Angular</li>
-    </ul>
-    <li>Back End</li>
-    <ul type="circle">
-        <li>Python</li>
-        <li>Java</li>
-        <li>C#</li>
-    </ul>
-</ul>
-<ul type="square">
-    <li>Front End</li>
-     <ul type="square">
-        <li>React</li>
-        <li>Vue</li>
-        <li>Angular</li>
-    </ul>
-    <li>Back End</li>
-    <ul type="square">
-        <li>Python</li>
-        <li>Java</li>
-        <li>C#</li>
-    </ul>
-</ul>
-<ul type="none">
-    <li>Front End</li>
-     <ul type="none">
-        <li>React</li>
-        <li>Vue</li>
-        <li>Angular</li>
-    </ul>
-    <li>Back End</li>
-    <ul type="none">
-        <li>Python</li>
-        <li>Java</li>
-        <li>C#</li>
-    </ul>
-</ul>
-
-
-  <ol>
-      <li>Python</li>
-      <li>Java</li>
-      <li>JavaScript</li>
-  </ol>
-   <ol type="A">
-      <li>Python</li>
-      <li>Java</li>
-      <li>JavaScript</li>
-  </ol>
-   <ol type="a">
-      <li>Python</li>
-      <li>Java</li>
-      <li>JavaScript</li>
-  </ol>
-   <ol type="I">
-      <li>Python</li>
-      <li>Java</li>
-      <li>JavaScript</li>
-  </ol>
-   <ol type="i">
-      <li>Python</li>
-      <li>Java</li>
-      <li>JavaScript</li>
-  </ol>
-
-  <video src="videos/no1.mp4" width="300" controls>
-    video ya erişilemiyor 
-</video>
-
-<audio src="muzikler/no2.mp3" controls>
- tarayıcı desteklemiyor
-
-</audio>
-
- <div class="box-1">
-        Lorem ipsum dolor sit amet consectetur adipisicing elit. Ad saepe magni distinctio accusantium dolorem. Vel, voluptate. Pariatur eum voluptatum incidunt recusandae, facere optio iste voluptatibus illo, repudiandae error deserunt itaque?
-    </div>
-
-    <h1>BAŞLIK 1</h1>
-    <div class="box-2">
-        Lorem ipsum dolor sit amet consectetur adipisicing elit. Repellat sunt itaque sequi corrupti laudantium, amet aperiam cum velit vero illum ad dolor minima omnis recusandae sed modi sapiente blanditiis reprehenderit?
-    </div>
-
-    <div class="box-3">
-        Lorem ipsum dolor sit amet consectetur adipisicing elit. Corrupti ipsam nulla quos harum cumque excepturi! Dolores harum sapiente numquam unde, optio quaerat asperiores! Repellendus iusto asperiores ipsum id possimus sed?
-    </div>
-
-
-    <meta charset="UTF-8" />
-    <meta name="viewport” contents"width=device-width, initial />
-
-
-   <!-- <img class="imege1" src="imeges/atatürk.webp" width="300" height="300"> 
-    <img class="imege2" src="imeges/atatürk.webp" width="300" height="300"> 
-    <div style="clear:both;"></div>
-        
-    </div>
-    <p>
-        Lorem ipsum, dolor sit amet consectetur adipisicing elit. A eligendi odio, tempora reprehenderit reiciendis consectetur voluptatum eos blanditiis. Architecto beatae quos nostrum ipsam aliquid earum harum voluptatem maiores ducimus, tempore placeat sit molestias officiis id. Provident quo non accusamus a libero consequatur aspernatur quos ducimus expedita modi eveniet praesentium dolorum est reprehenderit repellat minima, maxime ipsa magnam nostrum laborum excepturi veritatis vero! Asperiores accusamus fugit voluptas vero pariatur? Non magni inventore neque illo ipsam nihil, perspiciatis incidunt exercitationem ut sunt, error facere libero placeat iusto fuga enim. Temporibus rerum fuga repellendus accusamus iure hic nulla ducimus error dicta, ullam sed. Dolore adipisci esse atque voluptatum consectetur ipsum possimus at quis dolorem libero, dignissimos fugit consequatur veniam totam magnam corporis, modi maxime voluptatem. Adipisci expedita ea, illum quae ex, deserunt ratione omnis nulla mollitia et quidem ut accusantium consequatur maxime? Distinctio fugit temporibus qui itaque totam cumque, reiciendis voluptate quidem nam aliquam ipsum ea sequi iure facilis sed voluptates voluptatum harum expedita, a fuga, est doloribus repellendus rem! Blanditiis, fuga provident voluptas quia explicabo magnam, commodi ipsam est ratione quo quisquam asperiores sunt maiores, hic incidunt ad inventore voluptates. Suscipit atque adipisci iusto. Ullam, aliquam! Quidem unde quae recusandae quisquam possimus dolore amet a, odit est eveniet nemo vitae consequuntur dicta obcaecati illum voluptatum quis blanditiis? Fuga facilis officiis minus error officia alias asperiores nemo id corrupti debitis tempora laboriosam similique ut architecto, eveniet aliquid dicta obcaecati voluptate explicabo. Itaque dicta maiores, voluptatem asperiores, quaerat cum suscipit est autem rem iusto soluta modi libero recusandae repudiandae enim quam fugit! Consequuntur esse aliquam corporis veritatis veniam nihil quisquam dicta reiciendis at, molestiae quis inventore deserunt provident debitis quo ipsa minima dignissimos commodi eligendi excepturi! Reiciendis assumenda distinctio magni deserunt unde quos libero voluptatibus similique, quas, incidunt asperiores natus sequi possimus quis non!
-    </p>-->
-    <div class="box box-4"></div>
-    <div class="box box-5"></div>
-    <div class="box box-6"></div>
-    <p>
-     Lorem ipsum dolor sit amet consectetur adipisicing elit. Excepturi aliquam, neque porro quibusdam numquam hic reiciendis doloremque cum rem quos earum repellat nostrum eveniet id iure fuga corrupti magnam in quisquam incidunt praesentium reprehenderit unde consectetur dolorum! Quos soluta dolorum minus unde, nisi exercitationem sit optio quasi vero, vel sed illo aperiam, eos aut. Placeat ab ipsa consequatur, accusantium perferendis, officia labore dolorem, voluptatum vero omnis atque accusamus? Sed sapiente, asperiores molestias pariatur numquam mollitia voluptates, tempora fuga, commodi quo dolor quos reprehenderit id quas optio quisquam rem! Recusandae aspernatur cupiditate itaque ab molestias? Sapiente ab tempora voluptatibus saepe facilis officiis unde exercitationem. Dolor, possimus adipisci molestiae, molestias nisi impedit numquam architecto at quasi obcaecati culpa. Tenetur consectetur ab soluta alias ut sapiente! Nam dolor, ab, dolorum accusamus vel quisquam quod, corrupti facilis voluptate perspiciatis odio? Incidunt soluta aperiam optio consequatur quam accusantium. Id quisquam vel nam distinctio aliquam ipsum obcaecati voluptatibus, sint minima. Non quibusdam aspernatur hic dolores voluptate ratione eaque suscipit unde! Placeat esse voluptates unde voluptatibus non vero. Quaerat vero doloremque, nostrum aspernatur aliquam debitis beatae voluptate laborum temporibus nobis similique delectus porro veritatis aliquid exercitationem nesciunt voluptates facilis, obcaecati velit, cumque tempora earum odit quibusdam quod. Similique veniam in consequuntur rem? Iusto atque optio maiores voluptate reprehenderit laudantium ipsam laborum temporibus aliquid sunt magnam natus assumenda numquam rerum doloremque, est totam, quod voluptates beatae iure maxime. Atque sapiente amet dolorum, harum alias quos ratione nobis a quisquam pariatur! Dicta ipsam, facilis autem eos voluptas sed tempore? Mollitia autem illum odit eligendi, excepturi eius ad tempora iusto neque distinctio. Ratione, voluptas repudiandae nostrum, magni laudantium optio corrupti assumenda, a molestias sequi in voluptatem nisi possimus aliquid tempore recusandae ipsam maxime voluptates maiores saepe dignissimos quidem impedit id. Dicta laboriosam impedit at incidunt nobis, voluptate explicabo quas, odio sunt quae iste, vitae magni libero aspernatur id a nemo ex quo fugit sit sint! Assumenda, minus rem quaerat explicabo eos temporibus odit saepe dignissimos culpa laudantium enim unde perspiciatis eius reiciendis maiores tempore quae ipsam est sint modi aliquid. Dicta velit dolorum ab placeat magnam similique impedit, aperiam quae! Recusandae accusamus maxime nulla, amet harum voluptates sed tenetur. Nulla, similique ex temporibus voluptates esse possimus eligendi dolore autem omnis nemo doloribus id aliquid architecto? Non a, explicabo itaque temporibus nulla mollitia ipsam delectus iure, ullam laboriosam deserunt. Mollitia illum explicabo fugit dolore esse numquam dolorum nihil quam modi ullam iure optio odio natus maxime quas illo magni dolores repudiandae ducimus nisi, quisquam tenetur voluptatibus minima ipsum! Inventore debitis soluta necessitatibus nihil, quos exercitationem deleniti quod cumque possimus assumenda et eligendi doloremque ab excepturi aliquam aliquid explicabo nemo nostrum temporibus officiis sit. Consectetur omnis aspernatur excepturi voluptatum velit qui sequi voluptate debitis quibusdam, expedita enim repellendus non quo, soluta nobis, accusantium sit dolorum accusamus quis dolore sapiente. Dolorum error deleniti consectetur ut placeat ad nihil aliquid vero officiis veniam corporis, excepturi, velit, voluptatibus laborum doloribus dolores. Assumenda voluptatem magnam aspernatur corporis consequatur asperiores non, exercitationem repellat deleniti, ipsa autem tempora!
-    </p>
-
-    <div class="container">
-        <div class="box-7-8-9">
-            <h1>article 1</h1>
-            <p>Lorem ipsum dolor sit amet.</p>
-         <div class="box-7-8-9">
-            <h1>article 2</h1>
-            <p>Lorem ipsum dolor sit amet.</p>
-         <div class="box-7-8-9">
-            <h1>article 3</h1>
-            <p>Lorem ipsum dolor sit amet.</p>
-        <div class="box box-10"></div>
-        <div class="box box-11"></div>
-        <div class="box box-12"></div>
-    </div>
-    
+  <header><h1>HTML5 Semantik Sayfa Düzeni</h1></header>
+  <nav>
+    <a href="../index.html">← Alıştırmalar Hub</a>
+    <a href="responsive-cards.html">Responsive Kartlar</a>
+    <a href="semantic-form.html">İletişim Formu</a>
+  </nav>
+  <div class="layout">
+    <main>
+      <article>
+        <h2>&lt;main&gt; &amp; &lt;article&gt; İçerik Alanı</h2>
+        <p>Semantik HTML5 etiketleri (header, nav, main, article, aside, footer) hem arama motorları (SEO) hem de ekran okuyucular için erişilebilir bir sayfa iskeleti oluşturur.</p>
+      </article>
+    </main>
+    <aside>
+      <h2>&lt;aside&gt; Yan Menü</h2>
+      <p>İlgili bağlantılar, özet bilgiler veya hızlı navigasyon öğeleri bu alanda yer alır.</p>
+    </aside>
+  </div>
+  <footer>© 2026 HTML5 Layout Örneği</footer>
 </body>
 </html>
-
-<style>
-    .box-10{
-        background: red;
-    }
-     .box-11{
-        background: blue;
-    }
-     .box-12{
-        background: green;
-    }
-    .box-7-8-9 {
-        text-align: center;
-        background: #f2f2f2;
-        width: 200px;
-        border: 1px solid black;
-    }
-    .container {
-        width: 75%;
-        margin: 0 auto;
-        display: flex;
-        height: 600px;
-        background: black;
-        justify-content: space-around;
-    }
-    .box {
-        width: 48.5%;
-        height: 100px;
-        float: left;
-    }
-
-    
-
-    .box-4{
-        background-color: blue;
-    }
-    .box-5{
-        background-color: red;
-    }
-    .box-6{
-        background-color: green;
-    }
-
-
-    /*.imege1{
-        margin-right: 10px;
-        float:right;
-    }
-
-    .imege2{
-        margin-right: 10px;
-        float:left;
-    } */
-
-
-
-
-    *{
-        margin: 0;
-        padding: 0;
-        box-sizing: border-box;
-    }
-
-    div.box-1 {
-        /*margin: 50px 20px 50px 20px; */
-        /* margin: 50px 20px; */
-        background: #a7a7a7;
-        width: 500px;
-        margin-left: auto;
-        margin-right: auto;
-      /*  margin-left: 50px;
-        margin-right: 50px;
-        margin-top: 50px;
-        margin-bottom: 50px; */
-    }
-
-    div.box-2{
-        background: #a3a3a3;
-        width: 50%;
-        margin: 0 auto;
-    }
-
-    div.box-3{
-        width: 600px;
-        height: 300px;
-        border: 5px solid black;
-        padding-left: 30px;
-        padding-right: 30px;
-        padding-bottom: 30px;
-        padding-top: 30px;
-    }
-
-    </style>
-
-
-
-
